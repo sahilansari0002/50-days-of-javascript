@@ -1,31 +1,24 @@
-<a href="https://github.com/sahilansari0002/python-projects-"><img src="docs/readme-hero.svg" width="100%" alt="50 Projects in 50 Days — HTML, CSS and JavaScript projects from the 50 Projects in 50 Days course."></a>
+<a name="overview"></a>
+<img src="docs/readme-hero.svg" width="100%" alt="50 Projects · Browser experiments · HTML · CSS · JavaScript">
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; ✦ &nbsp;
-  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
-  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
-  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
-</p>
+<p align="center"><a href="LICENSE"><strong>License</strong></a> &nbsp; ✦ &nbsp; <a href="https://sahil-ali-java-portfolio.compassionatehorn32.chatgpt.site"><strong>Portfolio ↗</strong></a> &nbsp; ✦ &nbsp; <a href="https://www.linkedin.com/in/sahilansari0002/"><strong>LinkedIn ↗</strong></a></p>
 
-<a name="about"></a>
+**50 Projects** · This collection contains standalone browser experiments from 50 Projects in 50 Days. The examples use HTML, CSS and JavaScript despite the repository name.
 
-## 01. About
+| Explore | What to look for |
+| :--- | :--- |
+| [`script.js`](3d-boxes-background/script.js) | See how the tiled image is assembled. |
+| [`script.js`](animated-countdown/script.js) | Follow the countdown through playback and reset. |
 
-**50 Projects in 50 Days** — HTML, CSS and JavaScript projects from the 50 Projects in 50 Days course.
+## Run locally
 
-Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
+```sh
+git clone https://github.com/sahilansari0002/python-projects-.git
+cd python-projects-
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-<a name="inside"></a>
-
-## 02. Inside the project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/CSS-0b100e?style=for-the-badge&logoColor=c6f24e" alt="CSS">
-</p>
-
-- **Repository:** [python-projects-](https://github.com/sahilansari0002/python-projects-)
-- **Tech stack:** CSS
-- **Live site:** not published from this repository
+Open [the local preview](http://127.0.0.1:8000/animated-countdown/).
 
 <details>
 <summary><strong>Original project notes</strong></summary>
@@ -118,20 +111,4 @@ THE SOFTWARE.
 
 </details>
 
-<a name="setup"></a>
-
-## 03. Run locally
-
-```sh
-git clone https://github.com/sahilansari0002/python-projects-.git
-cd python-projects-
-```
-
-
-<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
-
-<p align="center">
-  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
-  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
-  <a href="#about">Back to top ↑</a>
-</p>
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Connect with Sahil Ali on LinkedIn"></a>
